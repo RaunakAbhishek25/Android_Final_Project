@@ -1,0 +1,90 @@
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.reusex.app"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.reusex.app"
+        minSdk = 24
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0.0"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables.useSupportLibrary = true
+
+        // Set your Razorpay merchant key in gradle.properties or local.properties when ready for live online payments.
+        buildConfigField("String", "RAZORPAY_KEY_ID", "\"\"")
+
+        def supabaseUrl = (project.findProperty("REUSEX_SUPABASE_URL") ?: "").toString().trim()
+        def supabaseAnonKey = (project.findProperty("REUSEX_SUPABASE_ANON_KEY") ?: "").toString().trim()
+        buildConfigField("String", "SUPABASE_URL", "\"${supabaseUrl}\"")
+        buildConfigField("String", "SUPABASE_ANON_KEY", "\"${supabaseAnonKey}\"")
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+        debug {
+            minifyEnabled false
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("com.google.android.material:material:1.12.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
+    implementation("androidx.cardview:cardview:1.0.0")
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+    implementation("androidx.viewpager2:viewpager2:1.1.0")
+    implementation("androidx.activity:activity:1.10.1")
+    implementation("androidx.fragment:fragment:1.8.6")
+
+    // Networking (Supabase REST, Auth & Storage)
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+    // Image loading & Shimmer
+    implementation("com.github.bumptech.glide:glide:4.16.0")
+    annotationProcessor("com.github.bumptech.glide:compiler:4.16.0")
+    implementation("com.facebook.shimmer:shimmer:0.5.0")
+
+    // Location services (optional current location)
+    implementation("com.google.android.gms:play-services-location:21.3.0")
+
+    // Razorpay SDK for verified INR online payments (requires merchant key & Cloud Function verification)
+    implementation("com.razorpay:checkout:1.6.41")
+
+    // Testing
+    testImplementation("junit:junit:4.13.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
+}

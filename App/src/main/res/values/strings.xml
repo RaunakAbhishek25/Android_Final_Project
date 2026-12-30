@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReuseX</string>
+    <string name="app_tagline">Reuse More. Waste Less.</string>
+    <string name="app_eco_subtitle">Buy, sell &amp; donate pre-loved items across India</string>
+
+    <!-- Auth & Security -->
+    <string name="admin_access_denied">Access Denied! You are not authorized as an Admin.</string>
+    <string name="account_blocked">Your account has been suspended by an administrator. Contact support.</string>
+    <string name="verify_email_title">Verify Your Email</string>
+    <string name="verify_email_desc">We have sent a verification link to your email address. Please verify your email before continuing.</string>
+    <string name="admin_portal_note">Authorized ReuseX administrators only. Public registration is disabled.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Explore</string>
+    <string name="nav_sell">Sell</string>
+    <string name="nav_donations">Donations</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Currency -->
+    <string name="currency_symbol">₹</string>
+    <string name="free_label">FREE</string>
+    <string name="free_inr_label">FREE (₹0)</string>
+
+    <!-- Generic Actions & States -->
+    <string name="search_hint">Search phones, laptops, books, furniture…</string>
+    <string name="select_location">Select Location</string>
+    <string name="all_india">All India</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="no_internet">No internet connection. Please check your network.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_orders_name">Orders &amp; Purchases</string>
+    <string name="channel_products_name">Listing Approvals</string>
+    <string name="channel_chat_name">Chat Messages</string>
+    <string name="channel_donations_name">Donations</string>
+    <string name="channel_admin_name">Admin Alerts</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Circular eco exchange arrows + leaf -->
+    <path
+        android:fillColor="#DCFCE7"
+        android:pathData="M54,26C38.54,26 26,38.54 26,54c0,4.85 1.24,9.41 3.41,13.39l6.39,-3.7C34.23,60.79 33.33,57.5 33.33,54c0,-11.41 9.26,-20.67 20.67,-20.67c4.53,0 8.71,1.46 12.11,3.93l-4.61,4.61h16.5V25.37l-5.64,5.64C67.35,27.85 60.9,26 54,26z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78.59,40.61l-6.39,3.7C73.77,47.21 74.67,50.5 74.67,54c0,11.41 -9.26,20.67 -20.67,20.67c-4.53,0 -8.71,-1.46 -12.11,-3.93l4.61,-4.61H30v16.5l5.64,-5.64C40.65,80.15 47.1,82 54,82c15.46,0 28,-12.54 28,-28C82,49.15 80.76,44.59 78.59,40.61z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40c-6.63,0 -12,5.37 -12,12c0,4.97 3.03,9.23 7.34,11.05c1.5,-3.65 4.44,-6.59 8.09,-8.09C59.86,53.97 62,51.23 62,48c0,-4.42 -3.58,-8 -8,-8z" />
+</vector>

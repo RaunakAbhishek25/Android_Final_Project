@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="screen_padding_lg">20dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_radius_sm">12dp</dimen>
+    <dimen name="card_elevation">1dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="toolbar_height">58dp</dimen>
+    <dimen name="bottom_nav_height">74dp</dimen>
+    <dimen name="product_card_width">182dp</dimen>
+    <dimen name="product_card_image_height">142dp</dimen>
+</resources>
